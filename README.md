@@ -29,3 +29,12 @@ Early-stage project. Experiments are planned, not yet implemented. All examples 
 ## Author
 
 [Antonio Ladeia](https://antonioladeia.com/) · [Engineering Notes](https://github.com/Ladeia/engineering-notes)
+
+## Repository guide
+
+- [Roadmap](ROADMAP.md)
+- [Contribution guidelines](CONTRIBUTING.md)
+- [Agent instructions](AGENTS.md)
+- [Experiment template](templates/experiment.md) and [architecture decision records](docs/adr/README.md)
+
+Run `python3 scripts/check_docs.py` to validate the initial documentation baseline.
